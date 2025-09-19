@@ -1,0 +1,22 @@
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.idea/
+.vscode/
+
+# Data file created by the app
+students.dat
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+

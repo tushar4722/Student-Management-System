@@ -1,0 +1,8 @@
+id,name,course,marks
+10,"Grace","Math","NaN"   
+11,"","English",85          
+12,"Henry","","92"        
+13,"Ivy","Art",-5          
+14,"Jack","Music",101       
+15,"Kara","PE",89           
+
